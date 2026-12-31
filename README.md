@@ -20,46 +20,6 @@ My background combines a **scientific and computer-focused education (NSI, Mathe
 
 ---
 
-<details>
-  <summary><strong>🔎 Current Research & Ongoing Watch</strong></summary>
-
-  *Quick overview of the topics I actively follow and work on.*
-
-- **Modern fullstack web**  
-  React + Vite, Node.js / Express, application architecture, testing, and cloud deployment.
-- **APIs and product tooling**  
-  Gmail API, Google Drive API, Stripe, YouTube Data API, SSR / CSR, Swagger / OpenAPI, i18n.
-- **DevOps, quality, and security**  
-  GitHub Actions, WSL Ubuntu + SSH, Docker, logging, monitoring, and OWASP-oriented practices.
-- **Standards and compliance**  
-  OWASP, W3C, GDPR / PCI-DSS, ISO-related standards, validation, and document reliability.
-- **PDF and document cryptography**  
-  PDF/A, Factur-X, VeraPDF, electronic signatures, metadata, timestamping, and traceability.
-- **AI applied to development**  
-  GitHub Copilot (IDE + CLI), Anthropic Claude / Claude Code, prompt engineering, and assisted workflows.
-- **Local AI and privacy-first thinking**  
-  Local AI with a pragmatic view of real limits: hardware, VRAM, context, and versatility.
-- **Knowledge systems and documentation engineering**  
-  Private documentation repository, interactive second brain, and traceable, verifiable documentation.
-
-</details>
-
-<details>
-  <summary><strong>🧭 What I am currently deepening the most</strong></summary>
-
-  *The areas where I currently invest the most effort.*
-
-- **Staying strongly practice-oriented**  
-  Learning through real projects, documenting methods, and turning what I learn into reusable processes.
-- **Building more reliable applications**  
-  With a real focus on security, documentation, and maintainability.
-- **Going deeper into less usual topics**  
-  Document compliance, electronic signatures, PDF-oriented cryptography, and knowledge systems.
-- **Bringing development, documentation, and AI assistance together**  
-  To build useful workflows without removing human validation.
-
-</details>
-
 *I enjoy creating digital and sound experiences that combine design, performance, and accessibility.*  
 *If you want to know more, feel free to contact me for any collaboration or question.*
 

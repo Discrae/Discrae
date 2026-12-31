@@ -148,30 +148,6 @@ My background combines a **scientific and computer-focused education (NSI, Mathe
 
 ---
 
-## 📈 My GitHub Stats
-
-<p align="center">
-  <!-- Activity graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Discrae&theme=github-compact&bg_color=0d1117&color=9e9e9e&line=9e9e9e&point=ffffff&area_color=0d1117&hide_border=true" alt="GitHub activity graph" />
-</p>
-
-<p align="center">
-  <table>
-    <tr>
-      <!-- Donut chart of languages -->
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Discrae&layout=donut&theme=dark&hide_border=true" alt="Most used languages" />
-      </td>
-      <!-- Trophies beside it -->
-      <td>
-        <img src="https://github-profile-trophy.vercel.app/?username=Discrae&theme=onedark&no-bg=true&no-frame=true&column=6" alt="GitHub trophies" />
-      </td>
-    </tr>
-  </table>
-</p>
-
----
-
 ## 📮 Contact Me
 
 - ✉️ **Email (Dev.)**: discrae.dev@gmail.com ✉️
